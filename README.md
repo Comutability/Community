@@ -19,11 +19,19 @@ Comutability is an independent, community-led, AI-assisted initiative to create 
 - [Project 001: FileGuide brief](projects/001-fileguide/PROJECT-BRIEF.md)
 - [Community issues and proposals](https://github.com/Comutability/Community/issues) (for proposals, feedback and public planning)
 
+## Our projects
+
+- **[Secure Net](https://github.com/Comutability/secure-net)** is an open protocol for private, end-to-end encrypted, quantum-resistant communication between sites and apps run by different people. Platforms run identities, people own them (their keys stay on their devices), and Secure Net carries what they send. It's a draft standard: changes are made through public proposals (SNIPs), and nothing has had a human cryptographic review yet. Start with [How Secure Net works](https://github.com/Comutability/secure-net/blob/main/docs/HOW_IT_WORKS.md).
+- **[Commonveil](https://github.com/Comutability/commonveil-rebuild)** is encrypted messaging and communities, live at [commonveil.online](https://commonveil.online) and self-hostable with Docker. It's the first site built on Secure Net. Its Secure Net features are experimental and opt-in.
+- **[FileGuide](projects/001-fileguide/PROJECT-BRIEF.md)** has been selected for discovery only.
+
+The standards behind Secure Net, and how Comutability governs them, are explained at [comutability.org/standards](https://comutability.org/standards).
+
 ## How to contribute
 
 You don't have to be a developer. You can propose a problem worth solving, test software, suggest usability or accessibility improvements, translate, document, design, review or code. Please be considerate and never post private credentials or sensitive personal information.
 
-We are establishing community governance, contributor policies and release standards. **The founding charter is approved; governance policies are still proposals.** Our [first application concept, FileGuide](projects/001-fileguide/PROJECT-BRIEF.md), has been selected for discovery only: no implementation or release has yet been approved.
+We are establishing community governance, contributor policies and release standards. **The founding charter is approved; community governance policies are still proposals.** Secure Net's own protocol governance (a Technical Steering Committee and a Community Council) is a draft in the [Secure Net repository](https://github.com/Comutability/secure-net/blob/main/GOVERNANCE.md).
 
 ## Transparency
 
@@ -44,6 +52,6 @@ We are organising work around **ChatGPT for ideas and research**, **Claude for c
 
 These are public **proposals**, not ratified policies. Individual source repositories and open-source licensing still require review.
 
-## Public website proposal (for Claude)
+## Public website
 
-We have prepared a [full Comutability public website brief](https://github.com/Comutability/Community/pull/8) and [Claude implementation handoff](https://github.com/Comutability/Community/blob/proposal/public-website-blueprint-v0.1/initiatives/public-website/CLAUDE-BUILD-HANDOFF.md). The proposed site will explain the community, project status, AI-assisted creation, human code review, contributor paths and a conditional Stripe support option. This is **not** an approved or deployed site, and no live payment link has been configured. Follow [implementation issue #9](https://github.com/Comutability/Community/issues/9).
+The website is live at [comutability.org](https://comutability.org). It covers the community, the Secure Net protocol and its standards, governance, and how to contribute. The original [website brief](https://github.com/Comutability/Community/pull/8) and [implementation issue #9](https://github.com/Comutability/Community/issues/9) record how it was planned.
